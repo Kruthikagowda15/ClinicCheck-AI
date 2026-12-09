@@ -1,0 +1,7 @@
+Date: 2026-11-20
+Patient ID: DEMO-1001
+Patient Name: Aarav Demo
+Diagnosis: Hypertension
+Medicine: ExampleMed 10 mg
+Allergy: Penicillin
+Blood Group: B+

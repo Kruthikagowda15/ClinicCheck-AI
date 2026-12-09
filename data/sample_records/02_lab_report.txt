@@ -1,0 +1,6 @@
+Date: 2026-11-28
+Patient ID: DEMO-1001
+Patient Name: Aarav Demo
+Test: Hemoglobin 13.2 g/dL (reference: 12.0-16.0)
+Test: Sodium 140 mmol/L (reference: 135-145)
+Blood Group: B+

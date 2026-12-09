@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/ai09.db
+data/uploads/*
+!data/uploads/.gitkeep
+reports/*.pdf

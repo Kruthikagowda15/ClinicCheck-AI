@@ -1,0 +1,6 @@
+Date: 2026-11-30
+Patient ID: DEMO-1001
+Patient Name: Aarav Demo
+Diagnosis: Hypertension - under review
+Medicine: ExampleMed 10 mg
+Allergy: Not recorded

@@ -1,0 +1,6 @@
+Date: 2026-10-15
+Patient ID: DEMO-1001
+Patient Name: Aarav Demo
+Diagnosis: Hypertension
+Allergy: No known allergies
+Blood Group: O+
